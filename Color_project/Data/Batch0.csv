@@ -1,0 +1,6 @@
+Batch, Sample, W, C, M, Y, K, R, G, B, Distance
+0, 0, 1, 0, 0, 0, 0, NaN, NaN, NaN, NaN
+0, 1, 0, 1, 0, 0, 0, NaN, NaN, NaN, NaN
+0, 2, 0, 0, 1, 0, 0, NaN, NaN, NaN, NaN
+0, 3, 0, 0, 0, 1, 0, NaN, NaN, NaN, NaN
+0, 4, 0, 0, 0, 0, 1, NaN, NaN, NaN, NaN

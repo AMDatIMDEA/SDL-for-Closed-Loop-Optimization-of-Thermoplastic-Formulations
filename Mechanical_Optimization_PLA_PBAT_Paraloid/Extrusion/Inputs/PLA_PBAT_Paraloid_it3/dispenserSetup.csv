@@ -1,0 +1,10 @@
+Dispenser,PLA,PBAT,Paraloid,Type,Calib
+1,1,0,0,pellet,0
+2,1,0,0,pellet,0
+3,1,0,0,pellet,0
+4,1,0,0,pellet,0
+5,0,1,0,pellet,0
+6,0,1,0,pellet,0
+7,0,1,0,pellet,0
+8,0,1,0,pellet,0
+9,0,0,1,powder,0.1
