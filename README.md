@@ -1,5 +1,5 @@
 # Asterion: A Self-Driving Laboratory for Closed-Loop Optimization of Thermoplastic Formulations
-
+[![DOI](https://zenodo.org/badge/github/1470355650.svg)](https://doi.org/10.5281/zenodo.25052839)
 This repository contains the data and code that support the article:
 
 > **A Self-Driving Laboratory for Closed-Loop Optimization of Thermoplastic Formulations**
